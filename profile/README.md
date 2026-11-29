@@ -1,9 +1,9 @@
 <div align="center">
   <br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="../assets/reveken-wordmark-white.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="../assets/reveken-wordmark-black.svg" />
-    <img alt="REVEKEN" src="../assets/reveken-wordmark-black.svg" width="320" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reveken-hq/.github/main/assets/reveken-wordmark-white.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/reveken-hq/.github/main/assets/reveken-wordmark-black.svg" />
+    <img alt="REVEKEN" src="https://raw.githubusercontent.com/reveken-hq/.github/main/assets/reveken-wordmark-black.svg" width="320" />
   </picture>
   <br /><br />
   <p><strong>Engineering Enduring Systems, Applied AI &amp; Future Products</strong></p>
