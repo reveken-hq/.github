@@ -22,8 +22,8 @@
 | Division | Status | Focus |
 | :--- | :---: | :--- |
 | **REVEKEN Systems** | `ACTIVE` | Production web platforms, EdTech operating systems, mobile & cloud engineering |
-| **REVEKEN Research** | `ACTIVE` | Explainable AI (Grad-CAM, SHAP), low-resource Bangla NLP, multimodal transformers & industrial visual inspection |
-| **REVEKEN Labs** | `R&D` | Embedded IoT telemetry, edge inference & autonomous robotics prototyping |
+| **REVEKEN Research** | `R&D` | Explainable AI (Grad-CAM, SHAP), low-resource Bangla NLP, multimodal transformers & industrial visual inspection |
+| **REVEKEN Labs** | `ACTIVE` | Multimodal clinical AI (`CXR-Sentinel`), embedded IoT telemetry, edge inference & autonomous robotics prototyping |
 | **REVEKEN Commerce** | `HORIZON` | Precision consumer hardware & direct-to-consumer retail infrastructure |
 
 ---
