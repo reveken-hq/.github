@@ -34,9 +34,9 @@
 
 ---
 
-### Founding Peer-Reviewed Research (Springer Nature & IEEE)
+### Prior Academic Research Background (CUET — Independent of REVEKEN)
 
-*Authored by Founding Architect Md. Rifat Hossen & collaborators (CUET affiliation):*
+*Prior peer-reviewed publications co-authored by Founding Architect Md. Rifat Hossen and collaborators at CUET (cited as independent scientific background, not REVEKEN-funded works):*
 
 - **BanglaSentNet** — *SN Computer Science* (Springer Nature, Scopus Q2 Journal, 2026) · [DOI](https://doi.org/10.1007/s42979-026-05053-x)
 - **Semiconductor Wafer Defect Detection with XAI** — *IEEE ECCE 2025* (First Author) · [DOI](https://doi.org/10.1109/ECCE64574.2025.11013292)
