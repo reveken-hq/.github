@@ -28,9 +28,11 @@
 
 ---
 
-### Active Flagship Initiative
+### REVEKEN Products & Deployed Systems
 
-- **[Shonkolpo](https://shonkolpo.web.app)** *(A REVEKEN Systems Initiative)* — Structured competitive examination and knowledge preparation platform engineered for Bangladesh's public-sector technical & administrative exams (`Next.js · TypeScript · Tailwind CSS · Firebase`).
+- **[Shonkolpo](https://shonkolpo.web.app)** *(REVEKEN Systems — Flagship)* — Structured competitive examination and knowledge preparation platform engineered for Bangladesh's Grade-9 to Grade-16 public-sector exams (`Next.js · TypeScript · Tailwind CSS · Firebase`).
+- **[MyCUETBus](https://mycuetbus.web.app)** *(REVEKEN Systems · IoT)* — Real-time IoT/MQTT campus fleet tracking & mobile telemetry platform actively serving **834+ verified users** (`React Native · Mapbox GL · ESP32/MQTT · Firebase`).
+- **[CXR-Sentinel](https://cxr-sentinal.vercel.app)** *(REVEKEN Labs · Applied AI)* — Uncertainty-aware multimodal clinical chest X-ray triage & structured reporting platform (`Next.js · TypeScript · Multimodal AI`).
 
 ---
 
