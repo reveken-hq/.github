@@ -13,6 +13,7 @@
     <a href="https://reveken.web.app/products">Products</a> &nbsp;&middot;&nbsp;
     <a href="https://reveken.web.app/research">Research Background</a> &nbsp;&middot;&nbsp;
     <a href="https://shonkolpo.web.app">Shonkolpo</a> &nbsp;&middot;&nbsp;
+    <a href="https://biddankur.web.app">Biddankur</a> &nbsp;&middot;&nbsp;
     <a href="mailto:revekenhq@gmail.com">revekenhq@gmail.com</a>
   </p>
 </div>
@@ -33,6 +34,7 @@
 ### REVEKEN Products & Deployed Systems
 
 - **[Shonkolpo](https://shonkolpo.web.app)** *(REVEKEN Systems — Flagship)* — Local-first examination preparation operating system engineered for Bangladesh's Grade-9 to Grade-16 public-sector competitions, featuring a native **Bijoy 52** Bangla typing engine, Dual-Vault Obsidian spaced repetition, and negative-marking mock simulations (`Next.js · TypeScript · Tailwind CSS · Firebase`).
+- **[Biddankur](https://biddankur.web.app)** *(REVEKEN Systems — EdTech Platform)* — Class 8–12 Science &amp; ICT academic platform featuring a protected PDF.js canvas reader via Cloudflare Worker edge proxy, dynamic student watermarking, and Admin CMS (`Next.js · TypeScript · PDF.js · Cloudflare Workers · Firebase`).
 - **[MyCUETBus](https://mycuetbus.web.app)** *(REVEKEN Systems · IoT)* — Real-time IoT/MQTT campus fleet tracking & mobile telemetry platform actively serving **834+ verified users** (`React Native · Mapbox GL · ESP32/MQTT · Firebase`).
 - **[CXR-Sentinel](https://cxr-sentinal.vercel.app)** *(REVEKEN Labs · Applied AI)* — Uncertainty-aware multimodal clinical chest X-ray triage & structured reporting platform (`Next.js · TypeScript · Multimodal AI`).
 
