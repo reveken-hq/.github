@@ -1,16 +1,18 @@
 <div align="center">
   <br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reveken-hq/.github/main/assets/reveken-wordmark-white.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/reveken-hq/.github/main/assets/reveken-wordmark-black.svg" />
-    <img alt="REVEKEN" src="https://raw.githubusercontent.com/reveken-hq/.github/main/assets/reveken-wordmark-black.svg" width="320" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reveken-hq/.github/main/assets/REVEKEN_Lockup_Horizontal_White_Transparent.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/reveken-hq/.github/main/assets/REVEKEN_Lockup_Horizontal_Black_Transparent.svg" />
+    <img alt="REVEKEN — The Boundless Wings" src="https://raw.githubusercontent.com/reveken-hq/.github/main/assets/REVEKEN_Lockup_Horizontal_Black_Transparent.svg" width="380" />
   </picture>
   <br /><br />
   <p><strong>Engineering Enduring Systems, Applied AI &amp; Future Products</strong></p>
   <p>
     <a href="https://reveken.web.app">Website</a> &nbsp;&middot;&nbsp;
+    <a href="https://reveken.web.app/divisions">Divisions</a> &nbsp;&middot;&nbsp;
+    <a href="https://reveken.web.app/products">Products</a> &nbsp;&middot;&nbsp;
+    <a href="https://reveken.web.app/research">Research Background</a> &nbsp;&middot;&nbsp;
     <a href="https://shonkolpo.web.app">Shonkolpo</a> &nbsp;&middot;&nbsp;
-    <a href="https://reveken.web.app/research">Research Archive</a> &nbsp;&middot;&nbsp;
     <a href="mailto:revekenhq@gmail.com">revekenhq@gmail.com</a>
   </p>
 </div>
@@ -24,13 +26,13 @@
 | **REVEKEN Systems** | `ACTIVE` | Production web platforms, EdTech operating systems, mobile & cloud engineering |
 | **REVEKEN Research** | `R&D` | Explainable AI (Grad-CAM, SHAP), low-resource Bangla NLP, multimodal transformers & industrial visual inspection |
 | **REVEKEN Labs** | `ACTIVE` | Multimodal clinical AI (`CXR-Sentinel`), embedded IoT telemetry, edge inference & autonomous robotics prototyping |
-| **REVEKEN Commerce** | `HORIZON` | Precision consumer hardware & direct-to-consumer retail infrastructure |
+| **REVEKEN Commerce** | `HORIZON` | Precision consumer hardware, branded apparel & direct-to-consumer retail infrastructure |
 
 ---
 
 ### REVEKEN Products & Deployed Systems
 
-- **[Shonkolpo](https://shonkolpo.web.app)** *(REVEKEN Systems — Flagship)* — Structured competitive examination and knowledge preparation platform engineered for Bangladesh's Grade-9 to Grade-16 public-sector exams (`Next.js · TypeScript · Tailwind CSS · Firebase`).
+- **[Shonkolpo](https://shonkolpo.web.app)** *(REVEKEN Systems — Flagship)* — Local-first examination preparation operating system engineered for Bangladesh's Grade-9 to Grade-16 public-sector competitions, featuring a native **Bijoy 52** Bangla typing engine, Dual-Vault Obsidian spaced repetition, and negative-marking mock simulations (`Next.js · TypeScript · Tailwind CSS · Firebase`).
 - **[MyCUETBus](https://mycuetbus.web.app)** *(REVEKEN Systems · IoT)* — Real-time IoT/MQTT campus fleet tracking & mobile telemetry platform actively serving **834+ verified users** (`React Native · Mapbox GL · ESP32/MQTT · Firebase`).
 - **[CXR-Sentinel](https://cxr-sentinal.vercel.app)** *(REVEKEN Labs · Applied AI)* — Uncertainty-aware multimodal clinical chest X-ray triage & structured reporting platform (`Next.js · TypeScript · Multimodal AI`).
 
